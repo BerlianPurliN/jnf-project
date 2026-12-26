@@ -1,505 +1,772 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Layanan Hukum — Firma Hukum Nusantara &amp; Rekan</title>
-  <meta
-    name="description"
-    content="Daftar 6 bidang praktik hukum umum (Perdata, Pidana, Bisnis, Keluarga &amp; Waris, Ketenagakerjaan, Pertanahan) beserta tanya jawab konsultasi."
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Layanan Hukum — Firma Hukum Nusantara &amp; Rekan" />
-  <meta
-    property="og:description"
-    content="Telusuri bidang layanan hukum untuk kebutuhan individu maupun korporasi dan lanjutkan konsultasi awal secara langsung."
-  />
-  <meta property="og:image" content="assets/images/og-cover.svg" />
-  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="assets/css/variables.css" />
-  <link rel="stylesheet" href="assets/css/base.css" />
-  <link rel="stylesheet" href="assets/css/layout.css" />
-  <link rel="stylesheet" href="assets/css/components.css" />
-  <link rel="stylesheet" href="assets/css/responsive.css" />
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layanan Hukum — Firma Hukum Nusantara dan Rekan</title>
+    <meta
+      name="description"
+      content="Daftar 6 bidang praktik hukum umum (Perdata, Pidana, Bisnis, Keluarga dan Waris, Ketenagakerjaan, Pertanahan) beserta tanya jawab konsultasi."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Layanan Hukum — Firma Hukum Nusantara dan Rekan"
+    />
+    <meta
+      property="og:description"
+      content="Telusuri bidang layanan hukum untuk kebutuhan individu maupun korporasi dan lanjutkan konsultasi awal secara langsung."
+    />
+    <meta property="og:image" content="assets/images/og-cover.svg" />
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/variables.css" />
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/layout.css" />
+    <link rel="stylesheet" href="assets/css/components.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand-link" href="index.html" aria-label="Beranda Firma Hukum Nusantara &amp; Rekan">
-        <img
-          class="brand-logo"
-          src="assets/images/logo.svg"
-          alt="Logo Firma Hukum Nusantara &amp; Rekan"
-          width="280"
-          height="44"
-        />
-      </a>
-
-      <nav class="site-nav" aria-label="Navigasi utama">
-        <ul class="nav-list">
-          <li><a class="nav-link" href="index.html">Beranda</a></li>
-          <li><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
-          <li><a class="nav-link" href="layanan.html" aria-current="page">Layanan</a></li>
-          <li><a class="nav-link" href="tim.html">Tim Advokat</a></li>
-          <li><a class="nav-link" href="kontak.html">Kontak</a></li>
-        </ul>
-      </nav>
-
-      <a class="btn btn-accent btn-sm header-cta" href="kontak.html">Konsultasi</a>
-
-      <button
-        type="button"
-        class="nav-toggle"
-        id="nav-toggle"
-        aria-expanded="false"
-        aria-controls="mobile-drawer"
-        aria-label="Buka menu navigasi"
-      >
-        <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="4" y1="6" x2="20" y2="6" />
-          <line x1="4" y1="12" x2="20" y2="12" />
-          <line x1="4" y1="18" x2="20" y2="18" />
-        </svg>
-        <svg class="icon icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
-          <line x1="18" y1="6" x2="6" y2="18" />
-          <line x1="6" y1="6" x2="18" y2="18" />
-        </svg>
-      </button>
-    </div>
-  </header>
-
-  <nav id="mobile-drawer" class="mobile-drawer" aria-label="Navigasi seluler" hidden>
-    <ul class="mobile-nav-list">
-      <li><a class="mobile-nav-link" href="index.html">Beranda</a></li>
-      <li><a class="mobile-nav-link" href="tentang.html">Tentang Kami</a></li>
-      <li><a class="mobile-nav-link" href="layanan.html" aria-current="page">Layanan</a></li>
-      <li><a class="mobile-nav-link" href="tim.html">Tim Advokat</a></li>
-      <li><a class="mobile-nav-link" href="kontak.html">Kontak</a></li>
-    </ul>
-    <a class="btn btn-accent btn-block" href="kontak.html">Konsultasi Awal</a>
-  </nav>
-
-  <main id="main-content">
-    <!-- 1. Page Header & Breadcrumb -->
-    <section class="page-header">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <ol class="breadcrumb-list">
-            <li><a class="breadcrumb-link" href="index.html">Beranda</a></li>
-            <li class="breadcrumb-sep" aria-hidden="true">/</li>
-            <li class="breadcrumb-current" aria-current="page">Layanan Hukum</li>
-          </ol>
-        </nav>
-        <h1>Bidang Layanan Hukum</h1>
-        <p class="lead">
-          Pilih kategori di bawah ini untuk memfilter layanan sesuai kebutuhan individu maupun bisnis/korporasi.
-        </p>
-        <hr class="accent-rule" />
-      </div>
-    </section>
-
-    <!-- 2. Filter & 3. Daftar Detail Layanan -->
-    <section class="section">
-      <div class="container">
-        <div class="filter-bar" role="group" aria-label="Filter kategori layanan hukum">
-          <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">
-            Semua Bidang (6)
-          </button>
-          <button type="button" class="filter-chip" data-filter="individu" aria-pressed="false">
-            Klien Individu
-          </button>
-          <button type="button" class="filter-chip" data-filter="bisnis" aria-pressed="false">
-            Bisnis / Korporasi
-          </button>
-        </div>
-
-        <div class="grid grid-3" id="services-grid">
-          <article class="card card-interactive service-card" id="perdata" data-category="individu">
-            <div class="service-card-head">
-              <div class="service-icon-box" aria-hidden="true">
-                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 3v18" />
-                  <path d="M5 7h14" />
-                  <path d="M5 7l-3 7h6l-3-7z" />
-                  <path d="M19 7l-3 7h6l-3-7z" />
-                  <path d="M8 21h8" />
-                </svg>
-              </div>
-              <span class="badge">Individu</span>
-            </div>
-            <h2>Hukum Perdata</h2>
-            <p class="text-secondary">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Penanganan sengketa hak dan kewajiban keperdataan secara litigasi maupun mediasi.
-            </p>
-            <ul class="service-list">
-              <li>Sengketa wanprestasi &amp; ingkar janji kontrak</li>
-              <li>Gugatan perbuatan melawan hukum (PMH)</li>
-              <li>Somasi, negosiasi, dan penagihan piutang</li>
-              <li>Permohonan eksekusi putusan pengadilan</li>
-            </ul>
-            <div class="card-footer-action">
-              <a class="btn btn-outline btn-block" href="kontak.html?layanan=perdata">
-                Konsultasikan Bidang Ini
-              </a>
-            </div>
-          </article>
-
-          <article class="card card-interactive service-card" id="pidana" data-category="individu">
-            <div class="service-card-head">
-              <div class="service-icon-box" aria-hidden="true">
-                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-                </svg>
-              </div>
-              <span class="badge">Individu</span>
-            </div>
-            <h2>Hukum Pidana</h2>
-            <p class="text-secondary">
-              Sed do eiusmod tempor incididunt ut labore. Pendampingan hukum menyeluruh guna menjaga hak-hak hukum klien di setiap tingkat pemeriksaan.
-            </p>
-            <ul class="service-list">
-              <li>Penyusunan laporan polisi &amp; pendampingan pelapor</li>
-              <li>Pendampingan saksi, tersangka, dan terdakwa</li>
-              <li>Pembelaan perkara penipuan &amp; penggelapan</li>
-              <li>Upaya hukum banding, kasasi, dan praperadilan</li>
-            </ul>
-            <div class="card-footer-action">
-              <a class="btn btn-outline btn-block" href="kontak.html?layanan=pidana">
-                Konsultasikan Bidang Ini
-              </a>
-            </div>
-          </article>
-
-          <article class="card card-interactive service-card" id="bisnis" data-category="bisnis">
-            <div class="service-card-head">
-              <div class="service-icon-box" aria-hidden="true">
-                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="7" width="20" height="14" rx="2" />
-                  <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
-                </svg>
-              </div>
-              <span class="badge">Bisnis / Korporasi</span>
-            </div>
-            <h2>Hukum Bisnis &amp; Korporasi</h2>
-            <p class="text-secondary">
-              Ut enim ad minim veniam, quis nostrud exercitation. Dukungan legal strategis bagi UMKM, startup, dan perseroan terbatas.
-            </p>
-            <ul class="service-list">
-              <li>Penyusunan &amp; tinjauan kontrak dagang (NDA, MoU, PKS)</li>
-              <li>Pendirian PT/CV, perubahan anggaran dasar, &amp; perizinan</li>
-              <li>Uji tuntas hukum (legal due diligence) transaksi</li>
-              <li>Penyelesaian sengketa pemegang saham &amp; rekanan</li>
-            </ul>
-            <div class="card-footer-action">
-              <a class="btn btn-outline btn-block" href="kontak.html?layanan=bisnis">
-                Konsultasikan Bidang Ini
-              </a>
-            </div>
-          </article>
-
-          <article class="card card-interactive service-card" id="keluarga-waris" data-category="individu">
-            <div class="service-card-head">
-              <div class="service-icon-box" aria-hidden="true">
-                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-                  <circle cx="9" cy="7" r="4" />
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-                </svg>
-              </div>
-              <span class="badge">Individu</span>
-            </div>
-            <h2>Hukum Keluarga &amp; Waris</h2>
-            <p class="text-secondary">
-              Duis aute irure dolor in reprehenderit. Penanganan isu keluarga secara sensitif, bermartabat, dan mengedepankan musyawarah.
-            </p>
-            <ul class="service-list">
-              <li>Gugatan atau permohonan perceraian &amp; harta bersama</li>
-              <li>Penetapan hak asuh anak dan nafkah keluarga</li>
-              <li>Perjanjian perkawinan (pra-nikah &amp; pasca-nikah)</li>
-              <li>Penetapan ahli waris dan penyelesaian sengketa waris</li>
-            </ul>
-            <div class="card-footer-action">
-              <a class="btn btn-outline btn-block" href="kontak.html?layanan=keluarga-waris">
-                Konsultasikan Bidang Ini
-              </a>
-            </div>
-          </article>
-
-          <article class="card card-interactive service-card" id="ketenagakerjaan" data-category="bisnis">
-            <div class="service-card-head">
-              <div class="service-icon-box" aria-hidden="true">
-                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
-                  <polyline points="14 2 14 8 20 8" />
-                  <line x1="16" y1="13" x2="8" y2="13" />
-                  <line x1="16" y1="17" x2="8" y2="17" />
-                </svg>
-              </div>
-              <span class="badge">Bisnis / Korporasi</span>
-            </div>
-            <h2>Hukum Ketenagakerjaan</h2>
-            <p class="text-secondary">
-              Excepteur sint occaecat cupidatat non proident. Pendampingan hubungan industrial yang seimbang bagi pemberi kerja maupun pekerja.
-            </p>
-            <ul class="service-list">
-              <li>Penyusunan Peraturan Perusahaan (PP) &amp; PKB</li>
-              <li>Penyusunan kontrak kerja PKWT, PKWTT, &amp; perjanjian alih daya</li>
-              <li>Pendampingan proses PHK &amp; perhitungan kompensasi</li>
-              <li>Bipartit, tripartit, hingga Pengadilan Hubungan Industrial</li>
-            </ul>
-            <div class="card-footer-action">
-              <a class="btn btn-outline btn-block" href="kontak.html?layanan=ketenagakerjaan">
-                Konsultasikan Bidang Ini
-              </a>
-            </div>
-          </article>
-
-          <article class="card card-interactive service-card" id="pertanahan" data-category="individu">
-            <div class="service-card-head">
-              <div class="service-icon-box" aria-hidden="true">
-                <svg class="icon icon-lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 10l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-                  <polyline points="9 22 9 12 15 12 15 22" />
-                </svg>
-              </div>
-              <span class="badge">Individu</span>
-            </div>
-            <h2>Hukum Pertanahan &amp; Properti</h2>
-            <p class="text-secondary">
-              Sunt in culpa qui officia deserunt mollit anim id est laborum. Perlindungan hukum atas transaksi dan sengketa aset tidak bergerak.
-            </p>
-            <ul class="service-list">
-              <li>Pemeriksaan keabsahan sertifikat (SHM, HGB, girik)</li>
-              <li>Sengketa kepemilikan, tumpang tindih, &amp; batas lahan</li>
-              <li>Penyusunan PPJB, perjanjian sewa, &amp; kerja sama bangun</li>
-              <li>Pendampingan pembatalan atau pemblokiran sertifikat</li>
-            </ul>
-            <div class="card-footer-action">
-              <a class="btn btn-outline btn-block" href="kontak.html?layanan=pertanahan">
-                Konsultasikan Bidang Ini
-              </a>
-            </div>
-          </article>
-        </div>
-
-        <div class="filter-empty" id="services-empty" hidden>
-          Tidak ada layanan yang sesuai dengan kategori terpilih.
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. FAQ Singkat (Accordion) -->
-    <section class="section section-alt">
-      <div class="container-narrow">
-        <div class="section-header">
-          <span class="eyebrow">Pertanyaan Umum</span>
-          <h2>FAQ Proses Konsultasi Awal</h2>
-        </div>
-
-        <div class="faq-list">
-          <div class="faq-item">
-            <button
-              type="button"
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-panel-1"
-            >
-              <span>Bagaimana cara memulai konsultasi hukum di Firma Hukum Nusantara &amp; Rekan?</span>
-              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-            <div class="faq-panel" id="faq-panel-1" hidden>
-              <p>
-                Anda dapat mengisi formulir pada halaman Hubungi Kami atau menekan tombol WhatsApp yang tersedia. Sampaikan ringkasan singkat kebutuhan Anda agar tim kami dapat menjadwalkan sesi diskusi awal dengan advokat yang relevan.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button
-              type="button"
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-panel-2"
-            >
-              <span>Apakah pertanyaan awal melalui WhatsApp langsung mengikat secara hukum?</span>
-              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-            <div class="faq-panel" id="faq-panel-2" hidden>
-              <p>
-                Tidak. Komunikasi awal melalui WhatsApp atau formulir situs hanya bertujuan untuk memahami konteks kebutuhan dan menjadwalkan konsultasi. Hubungan advokat–klien baru terbentuk setelah adanya kesepakatan resmi dan surat kuasa tertulis.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button
-              type="button"
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-panel-3"
-            >
-              <span>Bagaimana skema biaya jasa hukum ditetapkan?</span>
-              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-            <div class="faq-panel" id="faq-panel-3" hidden>
-              <p>
-                Lorem ipsum dolor sit amet. Besaran biaya disesuaikan dengan kompleksitas perkara, ruang lingkup pekerjaan, serta tahapan penanganan (konsultasi lepas, kontrak tetap bulanan/retainer, atau pendampingan perkara). Rincian biaya selalu dijelaskan secara transparan sebelum penugasan dimulai.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button
-              type="button"
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-panel-4"
-            >
-              <span>Apakah data dan kronologi perkara saya dijaga kerahasiaannya?</span>
-              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-            <div class="faq-panel" id="faq-panel-4" hidden>
-              <p>
-                Ya. Kami mematuhi kewajiban kerahasiaan profesi advokat. Namun pada tahap pesan awal WhatsApp, disarankan menyampaikan ringkasan singkat terlebih dahulu dan tidak mengirimkan dokumen sensitif lengkap sebelum jadwal konsultasi dikonfirmasi.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item">
-            <button
-              type="button"
-              class="faq-trigger"
-              aria-expanded="false"
-              aria-controls="faq-panel-5"
-            >
-              <span>Apakah konsultasi bisa dilakukan secara daring atau di luar jam kerja?</span>
-              <svg class="faq-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <polyline points="6 9 12 15 18 9" />
-              </svg>
-            </button>
-            <div class="faq-panel" id="faq-panel-5" hidden>
-              <p>
-                Konsultasi dapat dilakukan secara tatap muka di kantor kami maupun melalui panggilan video daring sesuai kesepakatan jadwal pada hari kerja Senin–Jumat pukul 09.00–17.00 WIB.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Banner CTA Pra-Footer -->
-    <section class="pre-footer-cta">
-      <div class="container pre-footer-inner">
-        <div>
-          <span class="eyebrow">Konsultasi Terarah</span>
-          <h2>Belum Yakin Bidang Hukum Mana yang Tepat?</h2>
-          <p class="text-secondary">
-            Pilih opsi Umum / Lainnya pada formulir konsultasi kami dan ceritakan kebutuhan Anda secara singkat.
-          </p>
-        </div>
-        <div class="pre-footer-actions">
-          <a class="btn btn-primary" href="kontak.html?layanan=umum">Kirim Pertanyaan Awal</a>
-          <a class="btn btn-outline" href="tim.html">Kenali Tim Advokat</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a
+          class="brand-link"
+          href="index.html"
+          aria-label="Beranda Firma Hukum Nusantara dan Rekan"
+        >
           <img
-            class="footer-brand-logo"
+            class="brand-logo"
             src="assets/images/logo.svg"
-            alt="Logo Firma Hukum Nusantara &amp; Rekan"
+            alt="Logo Firma Hukum Nusantara dan Rekan"
             width="280"
             height="44"
-            loading="lazy"
           />
-          <p class="footer-contact-text">
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mitra konsultasi dan pendampingan hukum umum untuk individu maupun dunia usaha di Indonesia.
+        </a>
+
+        <nav class="site-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Beranda</a></li>
+            <li><a class="nav-link" href="tentang.html">Tentang Kami</a></li>
+            <li>
+              <a class="nav-link" href="layanan.html" aria-current="page"
+                >Layanan</a
+              >
+            </li>
+            <li><a class="nav-link" href="tim.html">Tim Advokat</a></li>
+            <li><a class="nav-link" href="kontak.html">Kontak</a></li>
+          </ul>
+        </nav>
+
+        <a class="btn btn-accent btn-sm header-cta" href="kontak.html"
+          >Konsultasi</a
+        >
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Buka menu navigasi"
+        >
+          <svg
+            class="icon icon-menu"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <line x1="4" y1="6" x2="20" y2="6" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="18" x2="20" y2="18" />
+          </svg>
+          <svg
+            class="icon icon-close"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.75"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            hidden
+          >
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <nav
+      id="mobile-drawer"
+      class="mobile-drawer"
+      aria-label="Navigasi seluler"
+      hidden
+    >
+      <ul class="mobile-nav-list">
+        <li><a class="mobile-nav-link" href="index.html">Beranda</a></li>
+        <li><a class="mobile-nav-link" href="tentang.html">Tentang Kami</a></li>
+        <li>
+          <a class="mobile-nav-link" href="layanan.html" aria-current="page"
+            >Layanan</a
+          >
+        </li>
+        <li><a class="mobile-nav-link" href="tim.html">Tim Advokat</a></li>
+        <li><a class="mobile-nav-link" href="kontak.html">Kontak</a></li>
+      </ul>
+      <a class="btn btn-accent btn-block" href="kontak.html">Konsultasi Awal</a>
+    </nav>
+
+    <main id="main-content">
+      <!-- 1. Page Header & Breadcrumb -->
+      <section class="page-header">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <ol class="breadcrumb-list">
+              <li><a class="breadcrumb-link" href="index.html">Beranda</a></li>
+              <li class="breadcrumb-sep" aria-hidden="true">/</li>
+              <li class="breadcrumb-current" aria-current="page">
+                Layanan Hukum
+              </li>
+            </ol>
+          </nav>
+          <h1>Bidang Layanan Hukum</h1>
+          <p class="lead">
+            Pilih kategori di bawah ini untuk memfilter layanan sesuai kebutuhan
+            individu maupun bisnis/korporasi.
           </p>
+          <hr class="accent-rule" />
+        </div>
+      </section>
+
+      <!-- 2. Filter & 3. Daftar Detail Layanan -->
+      <section class="section">
+        <div class="container">
+          <div
+            class="filter-bar"
+            role="group"
+            aria-label="Filter kategori layanan hukum"
+          >
+            <button
+              type="button"
+              class="filter-chip"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              Semua Bidang (6)
+            </button>
+            <button
+              type="button"
+              class="filter-chip"
+              data-filter="individu"
+              aria-pressed="false"
+            >
+              Klien Individu
+            </button>
+            <button
+              type="button"
+              class="filter-chip"
+              data-filter="bisnis"
+              aria-pressed="false"
+            >
+              Bisnis / Korporasi
+            </button>
+          </div>
+
+          <div class="grid grid-3" id="services-grid">
+            <article
+              class="card card-interactive service-card"
+              id="perdata"
+              data-category="individu"
+            >
+              <div class="service-card-head">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg
+                    class="icon icon-lg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 3v18" />
+                    <path d="M5 7h14" />
+                    <path d="M5 7l-3 7h6l-3-7z" />
+                    <path d="M19 7l-3 7h6l-3-7z" />
+                    <path d="M8 21h8" />
+                  </svg>
+                </div>
+                <span class="badge">Individu</span>
+              </div>
+              <h2>Hukum Perdata</h2>
+              <p class="text-secondary">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                Penanganan sengketa hak dan kewajiban keperdataan secara
+                litigasi maupun mediasi.
+              </p>
+              <ul class="service-list">
+                <li>Sengketa wanprestasi dan ingkar janji kontrak</li>
+                <li>Gugatan perbuatan melawan hukum (PMH)</li>
+                <li>Somasi, negosiasi, dan penagihan piutang</li>
+                <li>Permohonan eksekusi putusan pengadilan</li>
+              </ul>
+              <div class="card-footer-action">
+                <a
+                  class="btn btn-outline btn-block"
+                  href="kontak.html?layanan=perdata"
+                >
+                  Konsultasikan Bidang Ini
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="card card-interactive service-card"
+              id="pidana"
+              data-category="individu"
+            >
+              <div class="service-card-head">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg
+                    class="icon icon-lg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  </svg>
+                </div>
+                <span class="badge">Individu</span>
+              </div>
+              <h2>Hukum Pidana</h2>
+              <p class="text-secondary">
+                Sed do eiusmod tempor incididunt ut labore. Pendampingan hukum
+                menyeluruh guna menjaga hak-hak hukum klien di setiap tingkat
+                pemeriksaan.
+              </p>
+              <ul class="service-list">
+                <li>Penyusunan laporan polisi dan pendampingan pelapor</li>
+                <li>Pendampingan saksi, tersangka, dan terdakwa</li>
+                <li>Pembelaan perkara penipuan dan penggelapan</li>
+                <li>Upaya hukum banding, kasasi, dan praperadilan</li>
+              </ul>
+              <div class="card-footer-action">
+                <a
+                  class="btn btn-outline btn-block"
+                  href="kontak.html?layanan=pidana"
+                >
+                  Konsultasikan Bidang Ini
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="card card-interactive service-card"
+              id="bisnis"
+              data-category="bisnis"
+            >
+              <div class="service-card-head">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg
+                    class="icon icon-lg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect x="2" y="7" width="20" height="14" rx="2" />
+                    <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" />
+                  </svg>
+                </div>
+                <span class="badge">Bisnis / Korporasi</span>
+              </div>
+              <h2>Hukum Bisnis dan Korporasi</h2>
+              <p class="text-secondary">
+                Ut enim ad minim veniam, quis nostrud exercitation. Dukungan
+                legal strategis bagi UMKM, startup, dan perseroan terbatas.
+              </p>
+              <ul class="service-list">
+                <li>Penyusunan dan tinjauan kontrak dagang (NDA, MoU, PKS)</li>
+                <li>
+                  Pendirian PT/CV, perubahan anggaran dasar, dan perizinan
+                </li>
+                <li>Uji tuntas hukum (legal due diligence) transaksi</li>
+                <li>Penyelesaian sengketa pemegang saham dan rekanan</li>
+              </ul>
+              <div class="card-footer-action">
+                <a
+                  class="btn btn-outline btn-block"
+                  href="kontak.html?layanan=bisnis"
+                >
+                  Konsultasikan Bidang Ini
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="card card-interactive service-card"
+              id="keluarga-waris"
+              data-category="individu"
+            >
+              <div class="service-card-head">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg
+                    class="icon icon-lg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </div>
+                <span class="badge">Individu</span>
+              </div>
+              <h2>Hukum Keluarga dan Waris</h2>
+              <p class="text-secondary">
+                Duis aute irure dolor in reprehenderit. Penanganan isu keluarga
+                secara sensitif, bermartabat, dan mengedepankan musyawarah.
+              </p>
+              <ul class="service-list">
+                <li>Gugatan atau permohonan perceraian dan harta bersama</li>
+                <li>Penetapan hak asuh anak dan nafkah keluarga</li>
+                <li>Perjanjian perkawinan (pra-nikah dan pasca-nikah)</li>
+                <li>Penetapan ahli waris dan penyelesaian sengketa waris</li>
+              </ul>
+              <div class="card-footer-action">
+                <a
+                  class="btn btn-outline btn-block"
+                  href="kontak.html?layanan=keluarga-waris"
+                >
+                  Konsultasikan Bidang Ini
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="card card-interactive service-card"
+              id="ketenagakerjaan"
+              data-category="bisnis"
+            >
+              <div class="service-card-head">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg
+                    class="icon icon-lg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="16" y1="13" x2="8" y2="13" />
+                    <line x1="16" y1="17" x2="8" y2="17" />
+                  </svg>
+                </div>
+                <span class="badge">Bisnis / Korporasi</span>
+              </div>
+              <h2>Hukum Ketenagakerjaan</h2>
+              <p class="text-secondary">
+                Excepteur sint occaecat cupidatat non proident. Pendampingan
+                hubungan industrial yang seimbang bagi pemberi kerja maupun
+                pekerja.
+              </p>
+              <ul class="service-list">
+                <li>Penyusunan Peraturan Perusahaan (PP) dan PKB</li>
+                <li>
+                  Penyusunan kontrak kerja PKWT, PKWTT, dan perjanjian alih daya
+                </li>
+                <li>Pendampingan proses PHK dan perhitungan kompensasi</li>
+                <li>
+                  Bipartit, tripartit, hingga Pengadilan Hubungan Industrial
+                </li>
+              </ul>
+              <div class="card-footer-action">
+                <a
+                  class="btn btn-outline btn-block"
+                  href="kontak.html?layanan=ketenagakerjaan"
+                >
+                  Konsultasikan Bidang Ini
+                </a>
+              </div>
+            </article>
+
+            <article
+              class="card card-interactive service-card"
+              id="pertanahan"
+              data-category="individu"
+            >
+              <div class="service-card-head">
+                <div class="service-icon-box" aria-hidden="true">
+                  <svg
+                    class="icon icon-lg"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.75"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M3 10l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                    <polyline points="9 22 9 12 15 12 15 22" />
+                  </svg>
+                </div>
+                <span class="badge">Individu</span>
+              </div>
+              <h2>Hukum Pertanahan dan Properti</h2>
+              <p class="text-secondary">
+                Sunt in culpa qui officia deserunt mollit anim id est laborum.
+                Perlindungan hukum atas transaksi dan sengketa aset tidak
+                bergerak.
+              </p>
+              <ul class="service-list">
+                <li>Pemeriksaan keabsahan sertifikat (SHM, HGB, girik)</li>
+                <li>Sengketa kepemilikan, tumpang tindih, dan batas lahan</li>
+                <li>Penyusunan PPJB, perjanjian sewa, dan kerja sama bangun</li>
+                <li>Pendampingan pembatalan atau pemblokiran sertifikat</li>
+              </ul>
+              <div class="card-footer-action">
+                <a
+                  class="btn btn-outline btn-block"
+                  href="kontak.html?layanan=pertanahan"
+                >
+                  Konsultasikan Bidang Ini
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="filter-empty" id="services-empty" hidden>
+            Tidak ada layanan yang sesuai dengan kategori terpilih.
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. FAQ Singkat (Accordion) -->
+      <section class="section section-alt">
+        <div class="container-narrow">
+          <div class="section-header">
+            <span class="eyebrow">Pertanyaan Umum</span>
+            <h2>FAQ Proses Konsultasi Awal</h2>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-1"
+              >
+                <span
+                  >Bagaimana cara memulai konsultasi hukum di Firma Hukum
+                  Nusantara dan Rekan?</span
+                >
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-panel" id="faq-panel-1" hidden>
+                <p>
+                  Anda dapat mengisi formulir pada halaman Hubungi Kami atau
+                  menekan tombol WhatsApp yang tersedia. Sampaikan ringkasan
+                  singkat kebutuhan Anda agar tim kami dapat menjadwalkan sesi
+                  diskusi awal dengan advokat yang relevan.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+              >
+                <span
+                  >Apakah pertanyaan awal melalui WhatsApp langsung mengikat
+                  secara hukum?</span
+                >
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-panel" id="faq-panel-2" hidden>
+                <p>
+                  Tidak. Komunikasi awal melalui WhatsApp atau formulir situs
+                  hanya bertujuan untuk memahami konteks kebutuhan dan
+                  menjadwalkan konsultasi. Hubungan advokat–klien baru terbentuk
+                  setelah adanya kesepakatan resmi dan surat kuasa tertulis.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+              >
+                <span>Bagaimana skema biaya jasa hukum ditetapkan?</span>
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-panel" id="faq-panel-3" hidden>
+                <p>
+                  Lorem ipsum dolor sit amet. Besaran biaya disesuaikan dengan
+                  kompleksitas perkara, ruang lingkup pekerjaan, serta tahapan
+                  penanganan (konsultasi lepas, kontrak tetap bulanan/retainer,
+                  atau pendampingan perkara). Rincian biaya selalu dijelaskan
+                  secara transparan sebelum penugasan dimulai.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+              >
+                <span
+                  >Apakah data dan kronologi perkara saya dijaga
+                  kerahasiaannya?</span
+                >
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-panel" id="faq-panel-4" hidden>
+                <p>
+                  Ya. Kami mematuhi kewajiban kerahasiaan profesi advokat. Namun
+                  pada tahap pesan awal WhatsApp, disarankan menyampaikan
+                  ringkasan singkat terlebih dahulu dan tidak mengirimkan
+                  dokumen sensitif lengkap sebelum jadwal konsultasi
+                  dikonfirmasi.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+              >
+                <span
+                  >Apakah konsultasi bisa dilakukan secara daring atau di luar
+                  jam kerja?</span
+                >
+                <svg
+                  class="faq-icon"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <polyline points="6 9 12 15 18 9" />
+                </svg>
+              </button>
+              <div class="faq-panel" id="faq-panel-5" hidden>
+                <p>
+                  Konsultasi dapat dilakukan secara tatap muka di kantor kami
+                  maupun melalui panggilan video daring sesuai kesepakatan
+                  jadwal pada hari kerja Senin–Jumat pukul 09.00–17.00 WIB.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Banner CTA Pra-Footer -->
+      <section class="pre-footer-cta">
+        <div class="container pre-footer-inner">
+          <div>
+            <span class="eyebrow">Konsultasi Terarah</span>
+            <h2>Belum Yakin Bidang Hukum Mana yang Tepat?</h2>
+            <p class="text-secondary">
+              Pilih opsi Umum / Lainnya pada formulir konsultasi kami dan
+              ceritakan kebutuhan Anda secara singkat.
+            </p>
+          </div>
+          <div class="pre-footer-actions">
+            <a class="btn btn-primary" href="kontak.html?layanan=umum"
+              >Kirim Pertanyaan Awal</a
+            >
+            <a class="btn btn-outline" href="tim.html">Kenali Tim Advokat</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <img
+              class="footer-brand-logo"
+              src="assets/images/logo.svg"
+              alt="Logo Firma Hukum Nusantara dan Rekan"
+              width="280"
+              height="44"
+              loading="lazy"
+            />
+            <p class="footer-contact-text">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mitra
+              konsultasi dan pendampingan hukum umum untuk individu maupun dunia
+              usaha di Indonesia.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="footer-title">Navigasi</h2>
+            <ul class="footer-links">
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="tentang.html">Tentang Kami</a></li>
+              <li><a href="layanan.html">Layanan Hukum</a></li>
+              <li><a href="tim.html">Tim Advokat</a></li>
+              <li><a href="kontak.html">Hubungi Kami</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-title">Bidang Praktik</h2>
+            <ul class="footer-links">
+              <li><a href="layanan.html#perdata">Hukum Perdata</a></li>
+              <li><a href="layanan.html#pidana">Hukum Pidana</a></li>
+              <li>
+                <a href="layanan.html#bisnis">Hukum Bisnis dan Korporasi</a>
+              </li>
+              <li>
+                <a href="layanan.html#keluarga-waris"
+                  >Hukum Keluarga dan Waris</a
+                >
+              </li>
+              <li><a href="layanan.html#pertanahan">Hukum Pertanahan</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 class="footer-title">Kantor dan Kontak</h2>
+            <p class="footer-contact-text">
+              Jl. Contoh Keadilan No. 88, Kebayoran Baru, Jakarta Selatan 12160
+              (Alamat Dummy)
+            </p>
+            <p class="footer-contact-text">Senin – Jumat: 09.00 – 17.00 WIB</p>
+            <ul class="footer-contact-list">
+              <li><a href="tel:+6281234567890">+62 812-3456-7890</a></li>
+              <li>
+                <a href="mailto:halo@nusantarahukum-contoh.id"
+                  >halo@nusantarahukum-contoh.id</a
+                >
+              </li>
+            </ul>
+          </div>
         </div>
 
-        <div>
-          <h2 class="footer-title">Navigasi</h2>
-          <ul class="footer-links">
-            <li><a href="index.html">Beranda</a></li>
-            <li><a href="tentang.html">Tentang Kami</a></li>
-            <li><a href="layanan.html">Layanan Hukum</a></li>
-            <li><a href="tim.html">Tim Advokat</a></li>
-            <li><a href="kontak.html">Hubungi Kami</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h2 class="footer-title">Bidang Praktik</h2>
-          <ul class="footer-links">
-            <li><a href="layanan.html#perdata">Hukum Perdata</a></li>
-            <li><a href="layanan.html#pidana">Hukum Pidana</a></li>
-            <li><a href="layanan.html#bisnis">Hukum Bisnis &amp; Korporasi</a></li>
-            <li><a href="layanan.html#keluarga-waris">Hukum Keluarga &amp; Waris</a></li>
-            <li><a href="layanan.html#pertanahan">Hukum Pertanahan</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h2 class="footer-title">Kantor &amp; Kontak</h2>
-          <p class="footer-contact-text">
-            Jl. Contoh Keadilan No. 88, Kebayoran Baru, Jakarta Selatan 12160 (Alamat Dummy)
+        <div class="footer-bottom">
+          <p class="footer-disclaimer">
+            &copy; 2026 Firma Hukum Nusantara dan Rekan (Konten Placeholder).
+            Informasi pada situs ini bersifat umum dan bukan merupakan nasihat
+            hukum resmi maupun pembentukan hubungan advokat–klien.
           </p>
-          <p class="footer-contact-text">
-            Senin – Jumat: 09.00 – 17.00 WIB
-          </p>
-          <ul class="footer-contact-list">
-            <li><a href="tel:+6281234567890">+62 812-3456-7890</a></li>
-            <li><a href="mailto:halo@nusantarahukum-contoh.id">halo@nusantarahukum-contoh.id</a></li>
-          </ul>
         </div>
       </div>
+    </footer>
 
-      <div class="footer-bottom">
-        <p class="footer-disclaimer">
-          &copy; 2026 Firma Hukum Nusantara &amp; Rekan (Konten Placeholder). Informasi pada situs ini bersifat umum dan bukan merupakan nasihat hukum resmi maupun pembentukan hubungan advokat–klien.
-        </p>
-      </div>
-    </div>
-  </footer>
+    <a
+      class="floating-wa"
+      data-wa-link="default"
+      href="https://wa.me/6281234567890"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Konsultasi melalui WhatsApp"
+    >
+      <svg
+        class="icon"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+        aria-hidden="true"
+      >
+        <path
+          d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.33 4.86 4.98-1.3a9.92 9.92 0 0 0 4.85 1.26h.01A9.92 9.92 0 0 0 22 11.91 9.92 9.92 0 0 0 12.04 2zm5.77 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.39 1.48.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.69-.17 1.37z"
+        />
+      </svg>
+      <span class="floating-wa-label">WhatsApp</span>
+    </a>
 
-  <a
-    class="floating-wa"
-    data-wa-link="default"
-    href="https://wa.me/6281234567890"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Konsultasi melalui WhatsApp"
-  >
-    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.33 4.86 4.98-1.3a9.92 9.92 0 0 0 4.85 1.26h.01A9.92 9.92 0 0 0 22 11.91 9.92 9.92 0 0 0 12.04 2zm5.77 14.07c-.24.68-1.41 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.32-1.65-.62-2.9-1.26-4.79-4.18-4.94-4.38-.14-.19-1.18-1.57-1.18-2.99 0-1.42.74-2.12 1-2.41.26-.29.57-.36.76-.36h.55c.18 0 .42-.07.65.49.24.58.82 2 .89 2.15.07.15.12.32.02.51-.1.19-.15.31-.29.48-.15.17-.31.38-.44.51-.15.15-.3.31-.13.6.17.29.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.39 1.48.29.15.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.69-.17 1.37z" />
-    </svg>
-    <span class="floating-wa-label">WhatsApp</span>
-  </a>
-
-  <script defer src="assets/js/config.js"></script>
-  <script defer src="assets/js/main.js"></script>
-  <script defer src="assets/js/services-filter.js"></script>
-</body>
+    <script defer src="assets/js/config.js"></script>
+    <script defer src="assets/js/main.js"></script>
+    <script defer src="assets/js/services-filter.js"></script>
+  </body>
 </html>
