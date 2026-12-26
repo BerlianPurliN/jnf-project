@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800" role="img" aria-label="Placeholder foto profil Hendra Wijaya, S.H.">
+  <rect width="600" height="800" fill="#edf1f7"/>
+  <rect x="24" y="24" width="552" height="752" rx="8" fill="none" stroke="#dce2ea" stroke-width="2"/>
+  <circle cx="300" cy="250" r="96" fill="#0f1f38"/>
+  <path d="M135 640c0-94 74-166 165-166s165 72 165 166v60H135v-60z" fill="#0f1f38"/>
+  <path d="M276 474l24 88 24-88" fill="#c59b48"/>
+  <text x="300" y="264" text-anchor="middle" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#c59b48">HW</text>
+  <text x="300" y="742" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#4a5568">Partner · Placeholder 3:4</text>
+</svg>

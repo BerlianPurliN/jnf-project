@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Ilustrasi ruang kantor Firma Hukum Nusantara &amp; Rekan">
+  <defs>
+    <linearGradient id="bgHero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#132645"/>
+      <stop offset="100%" stop-color="#0a1628"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgHero)"/>
+  <!-- Architectural Columns & Bookshelf Motif -->
+  <rect x="56" y="56" width="688" height="488" rx="8" fill="none" stroke="#c59b48" stroke-opacity="0.3" stroke-width="1.5"/>
+  <g fill="#1a3154" stroke="#c59b48" stroke-opacity="0.35" stroke-width="1.5">
+    <rect x="110" y="130" width="64" height="310" rx="2"/>
+    <rect x="200" y="130" width="64" height="310" rx="2"/>
+    <rect x="536" y="130" width="64" height="310" rx="2"/>
+    <rect x="626" y="130" width="64" height="310" rx="2"/>
+  </g>
+  <!-- Central Architectural Arch & Emblem -->
+  <path d="M300 440V250c0-55 45-100 100-100s100 45 100 100v190H300z" fill="#0f1f38" stroke="#c59b48" stroke-width="2"/>
+  <line x1="90" y1="440" x2="710" y2="440" stroke="#c59b48" stroke-width="2"/>
+  <!-- Scales Emblem -->
+  <g fill="none" stroke="#c59b48" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="400" y1="225" x2="400" y2="345"/>
+    <line x1="348" y1="255" x2="452" y2="255"/>
+    <path d="M348 255l-18 46h36l-18-46zm104 0l-18 46h36l-18-46z"/>
+    <line x1="366" y1="345" x2="434" y2="345"/>
+  </g>
+  <text x="400" y="492" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#ffffff">FIRMA HUKUM NUSANTARA &amp; REKAN</text>
+  <text x="400" y="520" text-anchor="middle" font-family="system-ui, sans-serif" font-size="13" font-weight="600" fill="#c59b48" letter-spacing="2.5">INTEGRITAS · KEPASTIAN · KERAHASIAAN</text>
+</svg>

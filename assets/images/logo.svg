@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 44" width="280" height="44" role="img" aria-label="Firma Hukum Nusantara &amp; Rekan">
+  <g fill="none" fill-rule="evenodd">
+    <!-- Emblem Shield & Pillar Scale -->
+    <rect x="2" y="4" width="36" height="36" rx="6" fill="#1a3154" stroke="#c59b48" stroke-width="1.5"/>
+    <path d="M20 11v22M12 16h16M12 16l-3 8h6l-3-8zm16 0l-3 8h6l-3-8zM15 33h10" stroke="#c59b48" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Wordmark -->
+    <text x="48" y="21" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#ffffff" letter-spacing="0.2">Nusantara &amp; Rekan</text>
+    <text x="48" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" font-weight="600" fill="#c59b48" letter-spacing="1.6">FIRMA HUKUM &amp; ADVOKAT</text>
+  </g>
+</svg>
