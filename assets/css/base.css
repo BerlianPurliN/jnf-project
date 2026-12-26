@@ -230,6 +230,7 @@ button {
   background-color: var(--color-accent);
   border: 0;
   margin: var(--space-4) 0 0;
+  transform-origin: left center;
 }
 
 .accent-rule-center {

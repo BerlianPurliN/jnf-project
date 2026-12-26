@@ -94,8 +94,8 @@
   --shadow-lg: 0 16px 40px rgba(15, 31, 56, 0.22);
 
   /* Motion */
-  --transition-fast: 180ms ease;
-  --transition-base: 240ms ease;
+  --transition-fast: 220ms ease;
+  --transition-base: 280ms ease;
 
   /* Z-index */
   --z-base: 1;

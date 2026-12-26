@@ -367,6 +367,7 @@
   line-height: 1.1;
   color: var(--color-accent);
   margin-bottom: var(--space-2);
+  font-variant-numeric: tabular-nums;
 }
 
 .stat-label {
